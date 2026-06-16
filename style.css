@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(252, 252, 252);
+    margin: 1;
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.tralha{
+background-color: rgb(238, 1, 53);
+max-width: 360px;
+margin: 0 auto;
+padding: 24px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(209, 13, 13, 0.1);
+text-align: center;
+}
+
+
+button{
+    background-color: rgb(8, 8, 8);
+    color: rgb(212, 11, 11);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
